@@ -1,0 +1,10 @@
+# Core numerical and visualization dependencies
+numpy>=1.24
+matplotlib>=3.7
+
+# Neural network training and inference
+torch>=2.0
+
+# Notebook runtime
+jupyter>=1.0
+ipykernel>=6.0
